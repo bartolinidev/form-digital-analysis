@@ -1,6 +1,6 @@
 # Digital Form Analytics
 
-This repository contains a JavaScript tracking example for a Polish primary-care (POZ) e-declaration form.
+This repository contains a JavaScript tracking example using Google Tag Manager's [data layer](https://developers.google.com/tag-platform/tag-manager/datalayer) for a Polish primary-care (POZ) e-declaration form.
 
 ## What the script tracks
 
